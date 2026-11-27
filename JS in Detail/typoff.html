@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Type of the data</h1>
+
+    <button onclick="typemethod()">Typeof</button>
+
+    <p id="para1"></p>
+
+    <p id="para2"></p>
+
+    <p id="para3"></p>
+
+
+    <script>
+
+        var score = 42;
+
+        var name = 'Zia';
+
+        var game_over = true;
+
+        function typemethod() {
+
+            document.getElementById("para1").innerHTML = "data type of score is : " + typeof (score);
+
+            document.getElementById("para2").innerHTML = "data type of name is " + typeof (name);
+
+            document.getElementById("para3").innerHTML = "data type of gameover is " + typeof (game_over);
+
+        }
+
+    </script>
+</body>
+
+</html>
